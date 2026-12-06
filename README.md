@@ -92,24 +92,6 @@ cd objectarium
 
 Ouvrir ensuite `index.html` dans le navigateur (double-clic).
 
-### Option 2 : avec un petit serveur local
-
-```bash
-# Python
-python -m http.server 8000
-
-# ou Node.js
-npx serve .
-```
-
-Puis aller sur `http://localhost:8000`.
-
-### Option 3 : GitHub Pages
-
-1. `Settings` → `Pages`
-2. Source : **Deploy from a branch** → `main` / `/ (root)`
-3. Le site est publié sur `https://samah-boudallaa.github.io/objectarium/`
-
 ---
 
 ## Raccourcis clavier
@@ -125,21 +107,6 @@ Puis aller sur `http://localhost:8000`.
 | QCM | `Entrée` | Question suivante |
 
 ---
-
-## Architecture
-
-Tout tient dans **un seul fichier** `index.html`, organisé en trois blocs :
-
-```
-index.html
-├── <style>     Thème (variables CSS clair/sombre), grille, composants, animations
-├── <body>      Pages : home · recap · cards · qcm · cases · exam
-└── <script>    Données + logique
-     ├── Données    Q (questions) · F (flashcards) · CASES (études de cas)
-     ├── État       S  →  sauvegarde / restauration via localStorage
-     ├── Modules    deck · qz · cs · ex   (cartes, QCM, cas, défi)
-     └── Outils     editor · palette de recherche · confettis · fond animé
-```
 
 **Choix techniques**
 
