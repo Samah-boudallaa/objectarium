@@ -90,7 +90,7 @@ git clone https://github.com/Samah-boudallaa/objectarium.git
 cd objectarium
 ```
 
-Ouvrir ensuite `index.html` dans le navigateur (double-clic).
+Ouvrir ensuite `index.html` dans le navigateur .
 
 ---
 
